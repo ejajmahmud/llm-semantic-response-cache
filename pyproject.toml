@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-semantic-response-cache"
+version = "0.1.0"
+description = "Implements normalized token-shingle SimHash semantic caching with TTL eviction and parameter-sensitive cache keys"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+llm-semantic-response-cache = "llm_semantic_response_cache.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["llm_semantic_response_cache*"]
